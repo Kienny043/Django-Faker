@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Subject</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #002c4b 0%, #9db1bf 50%, #75c1fc 100%);
+            min-height: 100vh;
+            padding: 60px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .content {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            padding: 50px 40px;
+            border-radius: 18px;
+            border: 1px solid rgba(150, 150, 150, 0.2);
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        h2 { color: #3f4d57; margin-bottom: 30px; font-size: 30px; font-weight: 700; text-align: center; }
+
+        form p { margin-bottom: 20px; }
+
+        form label {
+            display: block;
+            color: #3f4d57;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        form input,
+        form select,
+        form textarea {
+            width: 100%;
+            padding: 12px 14px;
+            background: #fff;
+            color: #444;
+            border: 2px solid #d3d9de;
+            border-radius: 10px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 14px;
+        }
+
+        form input:focus,
+        form select:focus,
+        form textarea:focus { outline: none; border-color: #75c1fc; }
+
+        .button-group {
+            display: flex;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .submit-btn, .cancel-btn {
+            flex: 1;
+            padding: 14px;
+            border-radius: 10px;
+            font-size: 15px;
+            font-weight: 600;
+            font-family: 'Poppins', sans-serif;
+            cursor: pointer;
+            text-align: center;
+            border: 2px solid;
+        }
+
+        .submit-btn {
+            background: #eef2f5;
+            color: #3e4b54;
+            border-color: #d3d9de;
+        }
+
+        .submit-btn:hover {
+            background: #d0d6dc;
+            color: #1f2a30;
+        }
+
+        .cancel-btn {
+            background: #f3d4d4;
+            color: #8c2f2f;
+            border-color: #e6bcbc;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cancel-btn:hover {
+            background: #e7b5b5;
+            color: #6b1f1f;
+            border-color: #dca7a7;
+        }
+
+        @media (max-width: 600px) {
+            .content { padding: 35px 25px; }
+            h2 { font-size: 26px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="content">
+    <h2>Add Subject</h2>
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <div class="button-group">
+            <button type="submit" class="submit-btn">Add Subject</button>
+            <a href="{% url 'subject_list1' %}" class="cancel-btn">Cancel</a>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>

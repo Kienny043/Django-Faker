@@ -1,0 +1,112 @@
+[
+  {
+    "model": "online_enrollment.course",
+    "pk": 1,
+    "fields": {
+      "course_id": "CS101",
+      "course_name": "Introduction to Programming",
+      "units": 3,
+      "room_number": "R101",
+      "instructor": "Dr. Alice Tan"
+    }
+  },
+  {
+    "model": "online_enrollment.course",
+    "pk": 2,
+    "fields": {
+      "course_id": "CS102",
+      "course_name": "Data Structures",
+      "units": 4,
+      "room_number": "R102",
+      "instructor": "Mr. John Cruz"
+    }
+  },
+  {
+    "model": "online_enrollment.course",
+    "pk": 3,
+    "fields": {
+      "course_id": "CS103",
+      "course_name": "Web Development",
+      "units": 3,
+      "room_number": "R103",
+      "instructor": "Ms. Maria Lopez"
+    }
+  },
+  {
+    "model": "online_enrollment.course",
+    "pk": 4,
+    "fields": {
+      "course_id": "CS104",
+      "course_name": "Database Systems",
+      "units": 4,
+      "room_number": "R104",
+      "instructor": "Dr. Kevin Santos"
+    }
+  },
+  {
+    "model": "online_enrollment.course",
+    "pk": 5,
+    "fields": {
+      "course_id": "CS105",
+      "course_name": "Operating Systems",
+      "units": 3,
+      "room_number": "R105",
+      "instructor": "Ms. Anna Reyes"
+    }
+  },
+  {
+    "model": "online_enrollment.course",
+    "pk": 6,
+    "fields": {
+      "course_id": "CS106",
+      "course_name": "Software Engineering",
+      "units": 3,
+      "room_number": "R106",
+      "instructor": "Mr. Mark Villanueva"
+    }
+  },
+  {
+    "model": "online_enrollment.course",
+    "pk": 7,
+    "fields": {
+      "course_id": "CS107",
+      "course_name": "Network Security",
+      "units": 3,
+      "room_number": "R107",
+      "instructor": "Dr. Paolo Diaz"
+    }
+  },
+  {
+    "model": "online_enrollment.course",
+    "pk": 8,
+    "fields": {
+      "course_id": "CS108",
+      "course_name": "Machine Learning",
+      "units": 4,
+      "room_number": "R108",
+      "instructor": "Ms. Carla Ramos"
+    }
+  },
+  {
+    "model": "online_enrollment.course",
+    "pk": 9,
+    "fields": {
+      "course_id": "CS109",
+      "course_name": "Mobile App Development",
+      "units": 3,
+      "room_number": "R109",
+      "instructor": "Mr. Luis Navarro"
+    }
+  },
+  {
+    "model": "online_enrollment.course",
+    "pk": 10,
+    "fields": {
+      "course_id": "CS110",
+      "course_name": "Cloud Computing",
+      "units": 3,
+      "room_number": "R110",
+      "instructor": "Dr. Fiona Delgado"
+    }
+  }
+]

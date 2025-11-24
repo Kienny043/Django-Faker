@@ -1,0 +1,12 @@
+[
+  {"model": "online_enrollment.guardian", "pk": 1, "fields": {"Full_name": "Juan Dela Cruz", "address": "123 Rizal St, Manila", "contact_number": "09171234567", "occupation": "Farmer", "relationship": "Father"}},
+  {"model": "online_enrollment.guardian", "pk": 2, "fields": {"Full_name": "Maria Dela Cruz", "address": "123 Rizal St, Manila", "contact_number": "09179876543", "occupation": "Teacher", "relationship": "Mother"}},
+  {"model": "online_enrollment.guardian", "pk": 3, "fields": {"Full_name": "Pedro Santos", "address": "45 Mabini St, Quezon City", "contact_number": "09221234567", "occupation": "Engineer", "relationship": "Father"}},
+  {"model": "online_enrollment.guardian", "pk": 4, "fields": {"Full_name": "Lucia Santos", "address": "45 Mabini St, Quezon City", "contact_number": "09227654321", "occupation": "Nurse", "relationship": "Mother"}},
+  {"model": "online_enrollment.guardian", "pk": 5, "fields": {"Full_name": "Carlos Reyes", "address": "789 Taft Ave, Manila", "contact_number": "09331234567", "occupation": "Businessman", "relationship": "Father"}},
+  {"model": "online_enrollment.guardian", "pk": 6, "fields": {"Full_name": "Ana Reyes", "address": "789 Taft Ave, Manila", "contact_number": "09339876543", "occupation": "Housewife", "relationship": "Mother"}},
+  {"model": "online_enrollment.guardian", "pk": 7, "fields": {"Full_name": "Roberto Villanueva", "address": "101 Padre Faura, Manila", "contact_number": "09441234567", "occupation": "Police Officer", "relationship": "Uncle"}},
+  {"model": "online_enrollment.guardian", "pk": 8, "fields": {"Full_name": "Clara Villanueva", "address": "101 Padre Faura, Manila", "contact_number": "09447654321", "occupation": "Doctor", "relationship": "Aunt"}},
+  {"model": "online_enrollment.guardian", "pk": 9, "fields": {"Full_name": "Miguel Navarro", "address": "88 España Blvd, Manila", "contact_number": "09551234567", "occupation": "Engineer", "relationship": "Father"}},
+  {"model": "online_enrollment.guardian", "pk": 10, "fields": {"Full_name": "Isabel Navarro", "address": "88 España Blvd, Manila", "contact_number": "09557654321", "occupation": "Teacher", "relationship": "Mother"}}
+]

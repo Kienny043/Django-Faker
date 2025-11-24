@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #002c4b 0%, #9db1bf 50%, #75c1fc 100%); /* dimmer */
+            min-height: 100vh;
+            padding: 60px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Softer background glow */
+        body::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(118, 200, 255, 0.712) 0%, transparent 70%);
+            animation: pulse 8s ease-in-out infinite;
+            z-index: 0;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.4; }
+            50% { transform: translate(-50%, -50%) scale(1.05); opacity: 0.6; }
+        }
+
+        .content {
+            position: relative;
+            z-index: 1;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            padding: 50px 40px;
+            border-radius: 18px;
+            border: 1px solid rgba(150, 150, 150, 0.2);
+            max-width: 900px;
+            width: 100%;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        h2 {
+            color: #3f4d57;
+            margin-bottom: 20px;
+            font-size: 30px;
+            font-weight: 700;
+        }
+
+        p {
+            color: #444;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+
+        .button-container {
+            display: flex;
+            flex-direction: column; /* vertical layout */
+            width: 100%;
+            gap: 15px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background: #eef2f5;
+            color: #3e4b54;
+            border: 2px solid #d3d9de;
+            border-radius: 10px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background: #d0d6dc;
+            color: #1f2a30;
+            transform: translateY(-2px);
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+        }
+
+        .logout-container {
+            margin-top: 35px;
+        }
+
+        .logout-container button {
+            background: #f3d4d4;
+            color: #8c2f2f;
+            border-color: #e6bcbc;
+        }
+
+        .logout-container button:hover {
+            background: #e7b5b5;
+            color: #6b1f1f;
+        }
+
+        @media (max-width: 600px) {
+            .content {
+                padding: 35px 25px;
+            }
+
+            h2 {
+                font-size: 26px;
+            }
+
+            button {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="content">
+        <h2>Welcome to your Dashboard, {{ user.username }}!</h2>
+        <p>Select an option below:</p>
+
+        <div class="button-container">
+            <a href="{% url 'course_list1' %}"><button>Course List</button></a>
+            <a href="{% url 'subject_list1' %}"><button>Subject List</button></a>
+            <a href="{% url 'guardian_list1' %}"><button>Guardian List</button></a>
+            <a href="{% url 'location_list1' %}"><button>Location List</button></a>
+            <a href="{% url 'academic_list1' %}"><button>Academic Enrolled List</button></a>
+        </div>
+    </div>
+
+    <div class="logout-container">
+        <a href="{% url 'logout_user' %}"><button>Logout</button></a>
+    </div>
+
+</body>
+</html>

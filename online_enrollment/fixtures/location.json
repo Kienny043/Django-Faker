@@ -1,0 +1,12 @@
+[
+  {"model": "online_enrollment.location", "pk": 1, "fields": {"region": "NCR", "city_municipality": "Manila", "barangay": "Malate", "postal_code": "1004", "province": "Metro Manila"}},
+  {"model": "online_enrollment.location", "pk": 2, "fields": {"region": "NCR", "city_municipality": "Quezon City", "barangay": "Diliman", "postal_code": "1101", "province": "Metro Manila"}},
+  {"model": "online_enrollment.location", "pk": 3, "fields": {"region": "NCR", "city_municipality": "Pasig", "barangay": "Buhay na Tubig", "postal_code": "1600", "province": "Metro Manila"}},
+  {"model": "online_enrollment.location", "pk": 4, "fields": {"region": "NCR", "city_municipality": "Makati", "barangay": "Bel-Air", "postal_code": "1209", "province": "Metro Manila"}},
+  {"model": "online_enrollment.location", "pk": 5, "fields": {"region": "NCR", "city_municipality": "Taguig", "barangay": "Fort Bonifacio", "postal_code": "1630", "province": "Metro Manila"}},
+  {"model": "online_enrollment.location", "pk": 6, "fields": {"region": "CALABARZON", "city_municipality": "Cavite City", "barangay": "Barangay I", "postal_code": "4100", "province": "Cavite"}},
+  {"model": "online_enrollment.location", "pk": 7, "fields": {"region": "CALABARZON", "city_municipality": "Laguna", "barangay": "Poblacion", "postal_code": "4000", "province": "Laguna"}},
+  {"model": "online_enrollment.location", "pk": 8, "fields": {"region": "Central Luzon", "city_municipality": "Angeles", "barangay": "Balibago", "postal_code": "2009", "province": "Pampanga"}},
+  {"model": "online_enrollment.location", "pk": 9, "fields": {"region": "Central Luzon", "city_municipality": "Olongapo", "barangay": "Bahay Pari", "postal_code": "2200", "province": "Zambales"}},
+  {"model": "online_enrollment.location", "pk": 10, "fields": {"region": "Bicol", "city_municipality": "Legazpi", "barangay": "Rawis", "postal_code": "4500", "province": "Albay"}}
+]

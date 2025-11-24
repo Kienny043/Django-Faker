@@ -1,0 +1,12 @@
+[
+  {"model": "online_enrollment.academicenrollment", "pk": 1, "fields": {"Name": "Carlos Dela Cruz", "program_code": "BSIT", "year_level": 1, "enrollment_status": "Enrolled", "scholarship_applied": "None"}},
+  {"model": "online_enrollment.academicenrollment", "pk": 2, "fields": {"Name": "Maria Santos", "program_code": "BSIT", "year_level": 2, "enrollment_status": "Enrolled", "scholarship_applied": "Academic Excellence"}},
+  {"model": "online_enrollment.academicenrollment", "pk": 3, "fields": {"Name": "Juan Reyes", "program_code": "BSCS", "year_level": 1, "enrollment_status": "Enrolled", "scholarship_applied": "Merit-Based"}},
+  {"model": "online_enrollment.academicenrollment", "pk": 4, "fields": {"Name": "Ana Lopez", "program_code": "BSCS", "year_level": 3, "enrollment_status": "Enrolled", "scholarship_applied": "None"}},
+  {"model": "online_enrollment.academicenrollment", "pk": 5, "fields": {"Name": "Miguel Navarro", "program_code": "BSIT", "year_level": 2, "enrollment_status": "Enrolled", "scholarship_applied": "Government Scholarship"}},
+  {"model": "online_enrollment.academicenrollment", "pk": 6, "fields": {"Name": "Isabel Villanueva", "program_code": "BSIT", "year_level": 4, "enrollment_status": "Graduated", "scholarship_applied": "Academic Excellence"}},
+  {"model": "online_enrollment.academicenrollment", "pk": 7, "fields": {"Name": "Pedro Ramos", "program_code": "BSCS", "year_level": 1, "enrollment_status": "Enrolled", "scholarship_applied": "None"}},
+  {"model": "online_enrollment.academicenrollment", "pk": 8, "fields": {"Name": "Clara Santos", "program_code": "BSCS", "year_level": 2, "enrollment_status": "Enrolled", "scholarship_applied": "Merit-Based"}},
+  {"model": "online_enrollment.academicenrollment", "pk": 9, "fields": {"Name": "Luis Diaz", "program_code": "BSIT", "year_level": 3, "enrollment_status": "Enrolled", "scholarship_applied": "Government Scholarship"}},
+  {"model": "online_enrollment.academicenrollment", "pk": 10, "fields": {"Name": "Fiona Ramos", "program_code": "BSIT", "year_level": 4, "enrollment_status": "Graduated", "scholarship_applied": "Academic Excellence"}}
+]

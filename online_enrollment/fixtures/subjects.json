@@ -1,0 +1,52 @@
+[
+  {
+    "model": "online_enrollment.subject",
+    "pk": 1,
+    "fields": {"subject_code": "MATH101", "sub_name": "Calculus I", "semester": "1st", "year_level": 1, "subject_type": "Core"}
+  },
+  {
+    "model": "online_enrollment.subject",
+    "pk": 2,
+    "fields": {"subject_code": "ENG101", "sub_name": "English Communication", "semester": "1st", "year_level": 1, "subject_type": "Core"}
+  },
+  {
+    "model": "online_enrollment.subject",
+    "pk": 3,
+    "fields": {"subject_code": "PHY101", "sub_name": "Physics I", "semester": "1st", "year_level": 1, "subject_type": "Core"}
+  },
+  {
+    "model": "online_enrollment.subject",
+    "pk": 4,
+    "fields": {"subject_code": "CS101", "sub_name": "Programming Fundamentals", "semester": "1st", "year_level": 1, "subject_type": "Core"}
+  },
+  {
+    "model": "online_enrollment.subject",
+    "pk": 5,
+    "fields": {"subject_code": "HIST101", "sub_name": "World History", "semester": "1st", "year_level": 1, "subject_type": "Elective"}
+  },
+  {
+    "model": "online_enrollment.subject",
+    "pk": 6,
+    "fields": {"subject_code": "CS201", "sub_name": "Data Structures", "semester": "2nd", "year_level": 2, "subject_type": "Core"}
+  },
+  {
+    "model": "online_enrollment.subject",
+    "pk": 7,
+    "fields": {"subject_code": "CS202", "sub_name": "Database Systems", "semester": "2nd", "year_level": 2, "subject_type": "Core"}
+  },
+  {
+    "model": "online_enrollment.subject",
+    "pk": 8,
+    "fields": {"subject_code": "CS203", "sub_name": "Web Development", "semester": "2nd", "year_level": 2, "subject_type": "Core"}
+  },
+  {
+    "model": "online_enrollment.subject",
+    "pk": 9,
+    "fields": {"subject_code": "MATH201", "sub_name": "Linear Algebra", "semester": "2nd", "year_level": 2, "subject_type": "Core"}
+  },
+  {
+    "model": "online_enrollment.subject",
+    "pk": 10,
+    "fields": {"subject_code": "CS204", "sub_name": "Software Engineering", "semester": "2nd", "year_level": 2, "subject_type": "Core"}
+  }
+]

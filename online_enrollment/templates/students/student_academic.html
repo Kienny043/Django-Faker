@@ -1,0 +1,76 @@
+{% extends 'base.html' %}
+{% block title %} Student Academic Enrollment {% endblock %}
+
+{% block content %}
+
+<style>
+    body { font-family: 'Poppins', sans-serif; }
+    .wrapper { 
+        background: rgba(255,255,255,0.85); 
+        backdrop-filter: blur(10px); 
+        padding: 40px 35px; 
+        border-radius: 18px; 
+        width: 100%; 
+        max-width: 1100px; 
+        margin: 40px auto; 
+        border: 1px solid rgba(150,150,150,0.2); 
+        box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+    h2 { text-align:center; color:#3f4d57; margin-bottom:20px; font-size:28px; }
+    .add-btn { 
+        display:inline-block; margin-bottom:15px; padding:12px 18px; border-radius:10px; 
+        background:#eef2f5; border:2px solid #d3d9de; color:#3e4b54; font-weight:600; text-decoration:none;
+    }
+    .add-btn:hover { background:#d0d6dc; color:#1f2a30; }
+    table { width:100%; border-collapse:collapse; background:#fff; border-radius:12px; overflow:hidden; margin-top:10px; box-shadow:0 4px 14px rgba(0,0,0,0.08); }
+    th { background:#e8f0f7; padding:12px; color:#3f4d57; font-weight:600; text-align:left; }
+    td { padding:12px; border-bottom:1px solid #e1e8ee; color:#324047; }
+    tr:hover { background:#f6f9fc; }
+    .edit-btn { color:#2f6b8c; font-weight:600; text-decoration:none; margin-right:10px; }
+    .edit-btn:hover { color:#1c4359; }
+    .delete-btn { color:#8c2f2f; font-weight:600; text-decoration:none; }
+    .delete-btn:hover { color:#6b1f1f; }
+    .bottom-buttons { margin-top:25px; display:flex; gap:12px; }
+    .bottom-buttons a { flex:1; text-align:center; padding:14px; border-radius:10px; font-weight:600; text-decoration:none; background:#f3d4d4; border:2px solid #e6bcbc; color:#8c2f2f; }
+    .bottom-buttons a:hover { background:#e7b5b5; color:#6b1f1f; border-color:#dca7a7; }
+</style>
+
+<div class="wrapper">
+    <h2>Academic Enrollment</h2>
+    <a href="{% url 'add_academic' %}" class="add-btn">Add New Enrollment</a>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Program Code</th>
+                <th>Year Level</th>
+                <th>Enrollment Status</th>
+                <th>Scholarship Applied</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for a in academic %}
+            <tr>
+                <td>{{ a.Name }}</td>
+                <td>{{ a.program_code }}</td>
+                <td>{{ a.year_level }}</td>
+                <td>{{ a.enrollment_status }}</td>
+                <td>{{ a.scholarship_applied }}</td>
+                <td>
+                    <a href="{% url 'edit_academic' a.pk %}" class="edit-btn">Edit</a>
+                    <a href="{% url 'delete_academic' a.pk %}" class="delete-btn">Delete</a>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <div class="bottom-buttons">
+        <a href="{% url 'add_academic' %}">Add New Academic</a>
+        <a href="{% url 'dashboard' %}">Back to Dashboard</a>
+    </div>
+</div>
+
+{% endblock %}
